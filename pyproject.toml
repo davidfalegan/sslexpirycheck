@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sslexpirycheck"
+version = "0.1.0"
+description = "Check SSL/TLS certificate validity and expiry from the command line"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Dare" }]
+dependencies = []
+
+# This is the important part: it tells pip/setuptools to create an
+# executable script named "sslexpirycheck" on PATH, which calls the
+# main() function inside src/sslexpirycheck/cli.py.
+[project.scripts]
+sslexpirycheck = "sslexpirycheck.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

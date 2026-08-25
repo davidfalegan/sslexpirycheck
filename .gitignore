@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+
+# Snapcraft build outputs
+*.snap
+parts/
+stage/
+prime/
+snap/.snapcraft/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store

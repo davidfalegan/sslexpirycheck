@@ -1,0 +1,26 @@
+name: sslexpirycheck
+base: core24       
+version: '0.1.0'
+summary: Check SSL/TLS certificate validity and expiry from the command line
+description: |
+  sslexpirycheck connects to a website over TLS and reports whether its
+  certificate is valid, along with its expiry date and issuer.
+
+  Sample usage:
+    sslexpirycheck <URL>
+    e.g.    
+    sslexpirycheck https://events.canonical.com
+
+grade: stable
+confinement: strict
+
+apps:
+  sslexpirycheck:
+    command: bin/sslexpirycheck
+    plugs:
+      - network
+
+parts:
+  sslexpirycheck:
+    plugin: python
+    source: .
